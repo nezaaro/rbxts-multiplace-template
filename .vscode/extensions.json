@@ -1,0 +1,9 @@
+{
+  "recommendations": [
+    "evaera.vscode-roblox-ts",
+    "johnnymorganz.stylua",
+    "esbenp.prettier-vscode",
+    "dbaeumer.vscode-eslint",
+    "rojo-rbx.rojo-vscode"
+  ]
+}

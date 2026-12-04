@@ -1,0 +1,30 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "build:game",
+            "type": "npm",
+            "script": "build:game",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "problemMatcher": ["$tsc"]
+        },
+        {
+            "label": "watch:game",
+            "type": "npm",
+            "script": "watch:game",
+            "isBackground": true,
+            "problemMatcher": ["$tsc-watch"],
+            "group": "build"
+        },
+        {
+            "label": "serve:game",
+            "type": "shell",
+            "command": "rojo serve places/game/default.project.json",
+            "isBackground": true,
+            "problemMatcher": []
+        }
+    ]
+}
